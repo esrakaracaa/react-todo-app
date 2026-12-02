@@ -2,6 +2,11 @@
 
 ReactJS (Vite), Bootstrap 5 ve tarayıcı `LocalStorage` kullanılarak geliştirilmiş modern bir CRUD (Ekleme, Listeleme, Güncelleme, Silme) görev yönetim uygulamasıdır.
 
+## Canlı Demo
+
+Uygulamayı doğrudan tarayıcı üzerinden test etmek için:  
+**[https://react-todo-app-7n38.netlify.app/](https://react-todo-app-7n38.netlify.app/)**
+
 ## Özellikler
 
 - **Görev Ekleme (Create):** Başlık, açıklama ve öncelik seviyesi (`Yüksek`, `Orta`, `Düşük`) ile yeni görev oluşturma.
